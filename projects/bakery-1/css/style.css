@@ -1,0 +1,339 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+.page1{
+    background-image: url("../imgs/drew-coffman-1872.jpg");
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    overflow: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.logo{
+    margin-left: 30px;
+    padding-top: 15px;
+}
+
+.logo img{
+        width: 60%;
+        height: auto;
+    }
+
+.list a{ 
+    text-decoration: none;
+    color: white;
+    transition: .5s;
+   }
+   
+.list ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    font-weight: 500;
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   }
+
+.list li{
+    transition: .5s;
+   }
+   
+  .list{
+   margin-top: 7px;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 50px;
+    /* background-color: rgba(0, 0, 0, 0); */
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(129, 99, 99, 0.945);
+}
+
+.nav-right button{
+    border-radius: 10px;
+    background-color: white;
+    padding: 8px;
+    border: none;
+    cursor: pointer;
+    transition: .5s;
+}
+
+.button{
+    margin: 20px;
+}
+
+.nav-right{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.nav-right button:hover{
+    background-color: rgba(126, 53, 22, 0.453);
+    transform: scale(1.1);
+}
+
+a:hover{
+    color: rgba(208, 126, 33, 0.452);
+}
+
+.list li:hover{
+    transform: scale(1.1);
+}
+
+.text{
+    text-align: center;
+    color: white;
+    
+    h1{
+        margin: 30px 0;
+        font-weight: bold;
+    }
+
+    p{
+        font-size: 22px;
+        font-weight: bold;
+    }
+
+    h2{
+        font-weight: bold;
+    }
+}
+
+.buttonr button{
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0);
+    padding: 15px;
+    cursor: pointer;
+    transition: .5s;
+    margin: 30px 15px;
+    border-color: black;
+    
+}
+
+.buttonl button{
+    border-radius: 10px;
+    background-color:rgba(255, 255, 0, 0.164);
+    padding: 15px;
+    cursor: pointer;
+    transition: .5s;
+    margin-top: 30px;
+    border-color: black;
+}
+
+.button{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.buttonl button:hover{
+    color: white;
+    background-color: rgb(255, 174, 0);
+    transform: scale(1.1);
+}
+
+.buttonr button:hover{
+    transform: scale(1.2);
+}
+
+.page2{
+    background-color: black;
+
+}
+
+.page2 .top{
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.page2 .top .img{
+    width: 30%;
+    img{
+        width: 100%;
+    }
+}
+
+
+.page2 .top .textR{
+    width: 60%;
+    color: white;
+    p{
+        margin: 30px;
+        font-size: 20px;
+    }
+
+
+    h1{
+        text-align: center;
+    }
+
+    li{
+        margin: 20px 45px;
+        font-size: 17px;
+    }
+}
+
+.page2 .bottom{
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.page2 .bottom .img{
+    width: 80%;
+    img{
+        width: 100%;
+        margin-left: 25px;
+    }
+    margin-right: 50px;
+}
+
+.page2 .bottom .textL{
+    color: white;
+    margin-right: 10%;
+    p{
+        margin: 30px;
+        font-size: 20px;
+    }
+
+    h1{
+        text-align: center;
+    }
+}
+
+.page3{
+    background-image: url("../imgs/drew-coffman-1872.jpg");
+    background-attachment: fixed;
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.page4{
+    background-color: black;
+    color: white;
+    h2{
+        text-align: center;
+        font-weight: bold;
+    }
+
+    p{
+        text-align: center;
+    }
+}
+
+.page4 .header{
+    text-align: center;
+    p{
+        margin-top: 10px;
+    }
+    padding-top: 20px;
+}
+
+.page4 .carts{
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart{
+    height: 50vh;
+    margin: 30px;
+    width: 30%;
+    img{
+        width: 70%;
+    }
+    text-align: center;
+    p, h2{
+        margin-top: 10px;
+    }
+}
+
+.contact{
+    background-color: black;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 80px 60px;
+    gap: 40px;
+}
+
+.contact-text{
+    line-height: 1.6;
+    color: white;
+    li{
+        margin-left: 15px;
+        margin-top: 10px;
+    }
+    h1{
+        text-align: center;
+    }
+    p{
+        margin: 10px 0;
+    }
+    
+}
+
+.contact-map{
+    width: 50%;
+}
+
+.page6{
+    background-color: black;
+    display: flex;
+    color: white;
+    padding: 40px 35px;
+    justify-content: space-between;
+}
+
+.card{
+    width: 30%;
+    h2{
+        text-align: center;
+    }
+    p{
+        margin: 15px;
+    }
+    li{
+        margin: 10px 0;
+        margin-left: 29%;
+    }
+}
+
+p{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.footer{
+    background-color:#282624;
+    text-align: center;
+    padding: 20px;
+
+    p{
+        margin: 15px;
+        color: white;
+    }
+}

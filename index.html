@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final project</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>SalmaHatim</h1>
+            </div>
+            <div class="links">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+        <section class="home" id="home">
+            <div class="me">
+                <h2>Hi, I’m a Front-End Junior</h2>
+                <p>I design and build clean, responsive websites with a focus on user experience and modern web
+                    technologies. Welcome to my portfolio!</p>
+                <div class="btn">
+                    <button><a href="#projects">View My Work</a></button>
+                </div>
+            </div>
+
+            <div class="img">
+                <img src="imgs/WhatsApp Image 2026-03-21 at 12.11.25 AM.jpeg" alt="TacTech">
+            </div>
+        </section>
+
+        <div class="about" id="about">
+            <h2>About Me</h2>
+            <div class="line">
+                <span></span>
+            </div>
+            <div class="div">
+                <div class="img">
+                    <img src="imgs/WhatsApp Image 2026-03-21 at 12.11.42 AM.jpeg" alt="">
+                </div>
+                <div class="content">
+                    <p>I’m a passionate front-end developer and computer science student
+                        who loves turning ideas into interactive, accessible web experiences.
+                        I enjoy working with HTML, CSS, and JavaScript to create clean, user-friendly interfaces.
+                        When I’m not coding, you can find me exploring open-source projects,
+                        attending tech meetups, or reading about the latest in web development.</p>
+                </div>
+            </div>
+        </div>
+
+        <section class="skills" id="skills">
+            <h2>Skills</h2>
+            <span></span>
+            <div class="cards-container" id="cards-container">
+
+            </div>
+
+        </section>
+
+        <div class="projects" id="projects">
+            <h2>Projects</h2>
+            <span></span>
+
+            <div class="project-container">
+
+            </div>
+        </div>
+
+        <section class="contact" id="contact">
+            <h2>Contact</h2>
+            <span></span>
+            <div id="error-msg"></div>
+            <form action="index.html" id="contact-form">
+                <div class="form">
+                    <div class="form-contaner">
+                        <label for="name" class="name">Name</label>
+                        <br><br>
+                        <input type="text" placeholder="Enter your name" id="name" required>
+                        <br><br><br>
+                        <label for="email" class="email">Email</label>
+                        <br><br>
+                        <input type="email" placeholder="Enter your email" id="email" required>
+                        <br><br><br>
+                        <label for="message" class="message">Message</label>
+                        <br><br>
+                        <textarea name="message" id="message" placeholder="Write your message here..."
+                            required></textarea>
+                        <br><br><br>
+                        <button type="submit">Send Message</button>
+                    </div>
+
+                </div>
+
+            </form>
+        </section>
+
+        <footer>
+            <div class="social">
+                <a href=""><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/salma-hatem-37a432382?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                    target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                <a href=""><i class="fa-brands fa-twitter"></i></a>
+            </div>
+
+            <div class="end">
+                <p>&copy; Salma Hatim .All rights reserved.</p>
+            </div>
+        </footer>
+
+    </main>
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <span id="close">&times;</span>
+            <h2 id="popup-title"></h2>
+            <p id="popup-text"></p>
+            <img id="popup-img" src="" alt="">
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
