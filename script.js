@@ -1,15 +1,16 @@
+/*************** Humburger ***************/
 document.addEventListener("DOMContentLoaded", function () {
   let links = document.querySelector(".links");
   let hamburger = document.querySelector(".hamburger");
-  let img = document.querySelector("img");
 
   hamburger.addEventListener("click", function () {
     links.classList.toggle("active");
-    img.classList.remove("img")
   });
 });
 
-const skills = [
+
+/*************** Skills ***************/
+ let skills = [
   {
     name: "HTML",
     img: "imgs\\html5-brands-solid-full.svg",
@@ -78,6 +79,8 @@ for (const skill of skills) {
   `;
 }
 
+
+/*************** Popup ***************/
 let popup = document.getElementById("popup");
 let popupTitle = document.getElementById("popup-title");
 let popupText = document.getElementById("popup-text");
@@ -113,6 +116,7 @@ popup.addEventListener("click", (e) => {
 });
 
 
+/*************** Projects ***************/
 let projects = [
   {
     title: "Portfolio Website",
@@ -151,6 +155,7 @@ projects.forEach(project => {
 });
 
 
+/*************** Form ***************/
 const contactForm = document.querySelector("form");
 const inputs = document.querySelectorAll("#name, #email, #message");
 
@@ -189,7 +194,7 @@ contactForm.addEventListener("submit", function (e) {
     hasError = true;
   }
 
-  if (message && message.length < 10) {
+  if (message.length < 10) {
     messageError.textContent = "Please enter at least 10 characters!";
     messageError.style.display = "block";
     hasError = true;

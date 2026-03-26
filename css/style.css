@@ -229,7 +229,8 @@ h2 {
     margin-top: 20px;
 }
 
-.card {
+.cards-container .card p {
+    display: none;
     width: 150px;
     padding: 15px;
     text-align: center;
@@ -238,11 +239,8 @@ h2 {
     transition: transform 0.3s, box-shadow 0.3s;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.085);
 
-    p {
-        display: none;
-    }
 }
-
+    
 .card:hover {
     transform: translateY(-5px);
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
@@ -523,11 +521,13 @@ footer {
 
 #message-error {
     color: red;
-    font-size: 14px;
+    font-size: 12px;
     margin-top: 5px;
     display: none;
     font-family: Arial, sans-serif;
 }
+
+
 
 /************ Media Query ************/
 
@@ -555,6 +555,10 @@ footer {
 
     header {
         padding-top: 10px;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
     }
 
     nav .links {
