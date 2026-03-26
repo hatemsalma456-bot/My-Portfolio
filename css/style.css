@@ -12,16 +12,12 @@
     --coler: rgb(57, 100, 174);
     --sc-bg: black;
     --p: rgb(144, 141, 141);
-
 }
-
-
 
 /****************** header ****************/
 header {
     width: 100%;
     background-color: var(--coler);
-
 }
 
 nav {
@@ -29,15 +25,12 @@ nav {
     justify-content: space-between;
     align-items: center;
     padding: 15px;
-
 }
 
 nav .logo {
     color: white;
     width: 30%;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-
-
 }
 
 nav .logo h1 {
@@ -48,7 +41,6 @@ nav .links {
     width: 50%;
     margin-left: 250px;
     transition: var(--hover-trans);
-
 }
 
 nav .links ul {
@@ -58,7 +50,6 @@ nav .links ul {
 
 nav .links li {
     list-style: none;
-
 }
 
 nav .links a {
@@ -82,13 +73,11 @@ nav .links a:hover {
 }
 
 /****************** home ****************/
-
 .home {
     display: flex;
     justify-content: space-around;
     padding: 150px;
     background-color: var(--mainbg);
-
 }
 
 .home .me {
@@ -132,7 +121,8 @@ nav .links a:hover {
         border-radius: 50%;
         border: solid gold 4px;
     }
-     margin-top: 70px;
+
+    margin-top: 70px;
 }
 
 h2 {
@@ -191,11 +181,9 @@ h2 {
     padding: 30px 0;
     font-size: 20px;
     margin-top: 40px;
-
 }
 
 /****************** skills ****************/
-
 .skills {
     padding-top: 90px;
     padding-bottom: 180px;
@@ -219,7 +207,6 @@ h2 {
 }
 
 .cards-container {
-
     padding: 20px;
     display: flex;
     flex-wrap: wrap;
@@ -229,8 +216,7 @@ h2 {
     margin-top: 20px;
 }
 
-.cards-container .card p {
-    display: none;
+.card {
     width: 150px;
     padding: 15px;
     text-align: center;
@@ -238,9 +224,12 @@ h2 {
     background-color: white;
     transition: transform 0.3s, box-shadow 0.3s;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.085);
-
 }
-    
+
+.cards-container .card p {
+    display: none;
+}
+
 .card:hover {
     transform: translateY(-5px);
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
@@ -289,7 +278,6 @@ svg {
         font-family: Arial, Helvetica, sans-serif;
         font-size: 15px;
     }
-
 }
 
 #close {
@@ -310,10 +298,7 @@ svg {
     }
 }
 
-
-
 /****************** projects ****************/
-
 .projects {
     background-color: white;
     padding-top: 90px;
@@ -338,7 +323,6 @@ svg {
     margin-top: 15px;
 }
 
-
 .project-container .card {
     width: 350px;
     background-color: white;
@@ -354,7 +338,6 @@ svg {
 .project-container .card img {
     width: 100%;
     border-radius: 10px;
-
 }
 
 .project-container .card .btn {
@@ -386,7 +369,6 @@ svg {
 }
 
 /****************** contact ****************/
-
 .contact {
     background-color: white;
     padding-bottom: 40px;
@@ -458,7 +440,6 @@ svg {
 }
 
 /****************** footer ****************/
-
 footer {
     background-color: var(--coler);
     padding: 60px;
@@ -506,7 +487,6 @@ footer {
     outline: none;
 }
 
-
 #error-msg {
     color: white;
     background-color: red;
@@ -518,7 +498,6 @@ footer {
     font-family: Arial, sans-serif;
 }
 
-
 #message-error {
     color: red;
     font-size: 12px;
@@ -527,10 +506,7 @@ footer {
     font-family: Arial, sans-serif;
 }
 
-
-
 /************ Media Query ************/
-
 @media(max-width: 768px) {
     .hamburger {
         display: flex;
@@ -546,7 +522,6 @@ footer {
         margin: 4px 0;
         width: 35px;
         transition: var(--hover-trans);
-
     }
 
     .hamburger:hover span {
@@ -607,7 +582,6 @@ footer {
     .home {
         display: flex;
         flex-direction: column-reverse;
-
     }
 
     .home .me {
@@ -687,5 +661,4 @@ footer {
     .message {
         font-size: 20px;
     }
-
 }
